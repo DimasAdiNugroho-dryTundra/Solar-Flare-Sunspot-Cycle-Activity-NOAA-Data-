@@ -22,10 +22,10 @@
 
 | Space Weather Metric | Observation Value | Visual Intensity Gauge | Operational Status / Assessment |
 | :--- | :---: | :---: | :--- |
-| **Daily Sunspot Number (SSN)** | **`121`** | `[▰▰▰▰▰▱▱▱▱▱]` | Active solar disk complex; multiple bipoles |
-| **10.7 cm Solar Radio Flux** | **`150.7 sfu`** | `[▰▰▰▰▰▱▱▱▱▱]` | Ionospheric F2-layer ionization baseline |
-| **Planetary Kp-Index (3h Max)** | **`1.68`** | `[▰▰▱▱▱▱▱▱▱▱]` | **G0 (Quiet)** — Minimal magnetospheric disturbance |
-| **24h Solar Flare Activity** | **`C2.3 @ 16:03 UTC`** | `C:7  M:0  X:0` | **🟢 NORMAL / PRODUCTIVE** |
+| **Daily Sunspot Number (SSN)** | **`122`** | `[▰▰▰▰▰▱▱▱▱▱]` | Active solar disk complex; multiple bipoles |
+| **10.7 cm Solar Radio Flux** | **`152.0 sfu`** | `[▰▰▰▰▰▱▱▱▱▱]` | Ionospheric F2-layer ionization baseline |
+| **Planetary Kp-Index (3h Max)** | **`1.90`** | `[▰▰▱▱▱▱▱▱▱▱]` | **G0 (Quiet)** — Minimal magnetospheric disturbance |
+| **24h Solar Flare Activity** | **`C7.3 @ 18:28 UTC`** | `C:7  M:0  X:0` | **🟢 NORMAL / PRODUCTIVE** |
 | **Solar Wind / IMF Condition** | **`Nominal (Estimated)`** | `~420 km/s &#124; Bz: ~-1.8 nT` | Coupled interplanetary magnetic field |
 
 ---
@@ -51,13 +51,13 @@ Moving observation window capturing the last 7 days leading to the current telem
 
 | Date (UTC) | Sunspot (SSN) | Radio Flux (10.7cm) | Max Kp | Geomagnetic Status | Flares (C / M / X) | Peak Flare Class |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `2026-12-17` | **135** | 166.0 sfu | Kp 3.94 | 🟢 Nominal | `C:8 M:0 X:0` | `C7.4` |
 | `2026-12-18` | **147** | 184.9 sfu | Kp 1.63 | 🟢 Quiet | `C:5 M:0 X:0` | `C2.7` |
 | `2026-12-19` | **140** | 171.3 sfu | Kp 1.38 | 🟢 Quiet | `C:5 M:0 X:0` | `C5.3` |
 | `2026-12-20` | **132** | 161.9 sfu | Kp 4.45 | 🟡 Active | `C:6 M:0 X:0` | `C5.0` |
 | `2026-12-21` | **148** | 177.4 sfu | Kp 1.42 | 🟢 Quiet | `C:8 M:0 X:0` | `C8.0` |
 | `2026-12-22` | **127** | 159.8 sfu | Kp 6.05 | 🔴 G2 Moderate | `C:5 M:0 X:0` | `C1.3` |
 | `2026-12-23` | **121** | 150.7 sfu | Kp 1.68 | 🟢 Quiet | `C:7 M:0 X:0` | `C2.3` |
+| `2026-12-24` | **122** | 152.0 sfu | Kp 1.90 | 🟢 Quiet | `C:7 M:0 X:0` | `C7.3` |
 
 ---
 
@@ -125,7 +125,7 @@ Moving observation window capturing the last 7 days leading to the current telem
 <div align="center">
 
 ### ⏱️ Last Automated Telemetry Sync
-`2026-12-23 03:57:37 UTC`
+`2026-12-24 04:01:29 UTC`
 
 **Data Telemetry Source:** [NOAA SWPC](https://www.swpc.noaa.gov/) & [SILSO Royal Observatory of Belgium](https://www.sidc.be/silso/)  
 **Maintained by:** [DimasAdiNugroho-dryTundra](https://github.com/DimasAdiNugroho-dryTundra) • *Autonomous Solar Data Pipeline*
